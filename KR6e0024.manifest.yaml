@@ -1,0 +1,206 @@
+canonical_identifier: bkk:krp/KR6e0024/v1
+canonical_location: https://kanripo.org/bkk/KR6e0024/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 略釋新華嚴經修行次第決疑論
+  identifiers:
+    alt_id:
+    - T36n1741
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T36/T36n1741.xml
+    old_id: T36n1741
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 甲
+  label: 甲
+  source_xml_id: wit2
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0024_000.yaml, hash: 'sha256:7fef3762c6cb3fb4d1be2d2af70d63af2a50b80cb8936afcce9753a77d350e33'}
+  - {seq: 2, filename: KR6e0024_002.yaml, hash: 'sha256:dd7af917d2e5b6f5a952abca12788c05402f041bc8d51a6632512207c31fd068'}
+  - {seq: 3, filename: KR6e0024_003.yaml, hash: 'sha256:1ed5cbbaece4d4acc1ab2f88f2acdef4fd71b876efc098b0e1ac284eba7b7d59'}
+  - {seq: 4, filename: KR6e0024_004.yaml, hash: 'sha256:5e03db3703bf393a70087b3be9b4dfff332a2f52c11a3931cbb8e6e4615e7942'}
+  - {seq: 5, filename: KR6e0024_005.yaml, hash: 'sha256:6a5d4ad0c3e83417b04a650ab984b1a1d3be5dae66b66b6c8df2f4cc88a8409f'}
+  - {seq: 6, filename: KR6e0024_006.yaml, hash: 'sha256:75994926ba450803599f2646bcf72e947af523089c1b37153eb3f59a015a7539'}
+  - {seq: 7, filename: KR6e0024_007.yaml, hash: 'sha256:dbf91ffed28dcd2633589a02e29b8f9b22af9bb94d6f3812bd7d389a89ccb7c6'}
+  - {seq: 8, filename: KR6e0024_008.yaml, hash: 'sha256:486f8ad8517a8b8a7d56de63807ecec9ebb68b1c32ebccff21bb622cf1ae5154'}
+  - {seq: 9, filename: KR6e0024_009.yaml, hash: 'sha256:e7cd4cdafb9467cea4002baaccbf356d56a03dff2bd387b5b3ee8b2d0c31710e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0024_000.markers.yaml, hash: 'sha256:19aff3822ebf9adb86efc74413ee0ede01a7f8e887955e2f0aa6f834313b3b19'}
+  - {seq: 2, role: markers, filename: assets/KR6e0024_002.markers.yaml, hash: 'sha256:13773a42ba5099ec57b2ccdb52050ff388b477dbbad22929d2389550a4cc8f9f'}
+  - {seq: 3, role: markers, filename: assets/KR6e0024_003.markers.yaml, hash: 'sha256:63cf1d31038198fdd71aeb29328b4492e235095aa753c3dd07420e9d845606a7'}
+  - {seq: 4, role: markers, filename: assets/KR6e0024_004.markers.yaml, hash: 'sha256:b68da6212bd28841616ccbe667c6d51d9edf4f76446149001dff41ff5d545b87'}
+  - {seq: 5, role: markers, filename: assets/KR6e0024_005.markers.yaml, hash: 'sha256:a994514781efb904e38548ba5d7efa4ff3574d7451515bddfca075b031e22ecb'}
+  - {seq: 6, role: markers, filename: assets/KR6e0024_006.markers.yaml, hash: 'sha256:c39fd09a6a57bf0a167a097fac270023cd7ebc11ff4fabb15d47016caef278ed'}
+  - {seq: 7, role: markers, filename: assets/KR6e0024_007.markers.yaml, hash: 'sha256:36b4eede766f68d3b19d6360823255b5102add4a70cd99ad91064b470ab30177'}
+  - {seq: 8, role: markers, filename: assets/KR6e0024_008.markers.yaml, hash: 'sha256:ddf3940d6a8553166bc361098de45dc3f9f73ffe9c2035888466064c39e13a9d'}
+  - {seq: 9, role: markers, filename: assets/KR6e0024_009.markers.yaml, hash: 'sha256:5de6876c906282ffe4e2cc5b285be3d0de06007eacf05957ff4420c516988385'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6e0024_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 華嚴經決疑論序
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6e0024_T_001a-juan-start
+    span:
+    - body
+    - 0
+    - 6031
+  label: '略釋新華嚴經修行次第決疑論
+
+    卷一之上'
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6e0024_T_001b-juan-start
+    span:
+    - body
+    - 0
+    - 6953
+  label: '略釋新華嚴經修行次第決疑論
+
+    卷一之下'
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6e0024_T_002a-juan-start
+    span:
+    - body
+    - 0
+    - 7290
+  label: '略釋新華嚴經修行次第決疑論
+
+    卷二之上'
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6e0024_T_002a-mulu-1
+    span:
+    - body
+    - 1312
+    - 1312
+  label: 十住門
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6e0024_T_002b-juan-start
+    span:
+    - body
+    - 0
+    - 6894
+  label: '略釋新華嚴經修行次第決疑論
+
+    卷二之下'
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6e0024_T_003a-juan-start
+    span:
+    - body
+    - 0
+    - 7152
+  label: '略釋新華嚴經修行次第決疑論
+
+    卷三之上'
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6e0024_T_003a-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 十行位
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6e0024_T_003b-juan-start
+    span:
+    - body
+    - 0
+    - 6707
+  label: '略釋新華嚴經修行次第決疑論
+
+    卷三之下'
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6e0024_T_003b-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 十迴向
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6e0024_T_004a-juan-start
+    span:
+    - body
+    - 0
+    - 6908
+  label: '略釋新華嚴經修行次第決疑論
+
+    卷四之上'
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6e0024_T_004a-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 十地位
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6e0024_T_004b-juan-start
+    span:
+    - body
+    - 0
+    - 6355
+  label: '略釋新華嚴經修行次第決疑論
+
+    卷四之下'
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6e0024_T_004b-mulu-1
+    span:
+    - body
+    - 5104
+    - 5104
+  label: 決疑論後記
+  type: mulu
+  level: 1
+hash: sha256:035a120c9390db3127f18601e73d26bcdccd445eaf0e1d7b315549a4694766be
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
