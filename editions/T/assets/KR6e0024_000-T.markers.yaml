@@ -24,10 +24,9 @@ markers:
   - {type: punctuation, offset: 0, content: '9', id: KR6e0024_T_000-bkkpn17}
   - {type: punctuation, offset: 0, content: ']', id: KR6e0024_T_000-bkkpn18}
   - {type: line-break, offset: 0, content: '', id: KR6e0024_T_000-1011c03, ed: T, 'n': 1011c03}
+  - {type: voice, offset: 0, id: h1, length: 7, name: head, source: xml, path: [1]}
   - {type: line-break, offset: 7, content: '', id: KR6e0024_T_000-1011c04, ed: T, 'n': 1011c04}
   - {type: line-break, offset: 7, content: '', id: KR6e0024_T_000-1011c05, ed: T, 'n': 1011c05}
-  - {type: xml-element, offset: 7, content: '', id: KR6e0024_T_000-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': author}}
-  - {type: xml-element, offset: 19, content: '', id: KR6e0024_T_000-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': author}}
   - {type: line-break, offset: 19, content: '', id: KR6e0024_T_000-1011c06, ed: T, 'n': 1011c06}
   - {type: xml-element, offset: 19, content: '', id: pT36p1011c0601, name: p, role: open, attrs: {'xml:id': pT36p1011c0601}}
   - {type: punctuation, offset: 24, content: ，, id: KR6e0024_T_000-bkkpn19}
@@ -151,23 +150,6 @@ markers:
   - {type: page-break, offset: 377, content: '', id: KR6e0024_T_000-1012a, 'n': 1012a, ed: T, source_xml_id: T36.1741.1012a}
   - {type: line-break, offset: 377, content: '', id: KR6e0024_T_000-1012a01, ed: T, 'n': 1012a01}
   - {type: line-break, offset: 377, content: '', id: KR6e0024_T_000-1012a02, ed: T, 'n': 1012a02}
-  - {type: variant, offset: 682, length: 1, content: 中, 甲: 以}
-  - {type: variant, offset: 874, length: 1, content: 北, 甲: 比}
-  - {type: variant, offset: 1337, length: 1, content: 己, 大: 巳}
-  - {type: variant, offset: 1774, length: 1, content: 又, 甲: 此}
-  - {type: variant, offset: 1795, length: 1, content: 己, 大: 巳}
-  - {type: variant, offset: 1880, length: 1, content: 果J15n0006_p0648b07, 大: 也, 甲: 果}
-  - {type: variant, offset: 2026, length: 1, content: 得, 甲: 德}
-  - {type: variant, offset: 2343, length: 1, content: 濟, 甲: 齊}
-  - {type: variant, offset: 2892, length: 1, content: 己, 大: 已}
-  - {type: variant, offset: 3889, length: 1, content: 帳J15n0006_p0665b19, 大: 悵}
-  - {type: variant, offset: 4112, length: 1, content: 間, 甲: 閣}
-  - {type: variant, offset: 4834, length: 1, content: 等, 甲: 為}
-  - {type: variant, offset: 5920, length: 1, content: 成, 甲: 滅}
-  - {type: variant, offset: 6087, length: 1, content: 奕, 大: 弈}
-  - {type: variant, offset: 6224, length: 1, content: 汝, 甲: 是}
-  - {type: variant, offset: 6840, length: 1, content: 己, 大: 已}
-  - {type: variant, offset: 6929, length: 1, content: 者, 甲: 法}
   body: []
   back: []
-hash: sha256:a8d600f53a6de2c2245cdfe27c248035447895ed6772e884a9303e9902f5dd77
+hash: sha256:353587c534e9f039109d8aa6d3831f320961b5d183e16d0fc9fcd65f6a5470f5

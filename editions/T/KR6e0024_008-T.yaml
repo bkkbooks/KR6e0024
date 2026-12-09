@@ -12,7 +12,7 @@ body:
       卷四之上', id: KR6e0024_T_004a-juan-start, juan_n: 004a, jhead: '略釋新華嚴經修行次第決疑論
 
       卷四之上'}
-  - {type: 其他, offset: 8, content: 十地位, id: KR6e0024_T_004a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 8, content: 十地位, id: KR6e0024_T_004a-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 6908, content: 略釋新華嚴經修行次第決疑論卷四之上, id: KR6e0024_T_004a-juan-end, juan_n: 004a, jhead: 略釋新華嚴經修行次第決疑論卷四之上}
 metadata:
   title: 略釋新華嚴經修行次第決疑論
@@ -22,4 +22,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T36/T36n1741.xml
     old_id: T36n1741
-hash: sha256:a5591e18d8ee623660d120aa13ac81a463e97f99f66ce6e0053b148139d8d8ac
+hash: sha256:7cbcb56f14ddae4e87f36a748a13162bc25163a8ff61b0ca196b89f577de172a

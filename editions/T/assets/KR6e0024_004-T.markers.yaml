@@ -5,8 +5,6 @@ markers:
   body:
   - {type: line-break, offset: 0, content: '', id: KR6e0024_T_002a-1021a04, ed: T, 'n': 1021a04}
   - {type: line-break, offset: 0, content: '', id: KR6e0024_T_002a-1021a05, ed: T, 'n': 1021a05}
-  - {type: xml-element, offset: 0, content: '', id: KR6e0024_T_004-bkkxmlele1, name: byline, role: open, attrs: {'cb:type': author}}
-  - {type: xml-element, offset: 8, content: '', id: KR6e0024_T_004-bkkxmlele2, name: byline, role: close, attrs: {'cb:type': author}}
   - {type: line-break, offset: 8, content: '', id: KR6e0024_T_002a-1021a06, ed: T, 'n': 1021a06}
   - {type: xml-element, offset: 8, content: '', id: pT36p1021a0601, name: p, role: open, attrs: {'xml:id': pT36p1021a0601}}
   - {type: punctuation, offset: 18, content: ，, id: KR6e0024_T_004-bkkpn1}
@@ -393,6 +391,7 @@ markers:
   - {type: punctuation, offset: 1782, content: ，, id: KR6e0024_T_004-bkkpn273}
   - {type: line-break, offset: 1784, content: '', id: KR6e0024_T_002a-1022a24, ed: T, 'n': 1022a24}
   - {type: punctuation, offset: 1792, content: 。, id: KR6e0024_T_004-bkkpn274}
+  - {type: variant, offset: 1795, length: 1, content: 己, 大: 巳}
   - {type: punctuation, offset: 1796, content: ，, id: KR6e0024_T_004-bkkpn275}
   - {type: punctuation, offset: 1800, content: ，, id: KR6e0024_T_004-bkkpn276}
   - {type: line-break, offset: 1801, content: '', id: KR6e0024_T_002a-1022a25, ed: T, 'n': 1022a25}
@@ -1060,6 +1059,7 @@ markers:
   - {type: page-break, offset: 4833, content: '', id: KR6e0024_T_002a-1024b, 'n': 1024b, ed: T, source_xml_id: T36.1741.1024b}
   - {type: line-break, offset: 4833, content: '', id: KR6e0024_T_002a-1024b01, ed: T, 'n': 1024b01}
   - {type: punctuation, offset: 4834, content: 。, id: KR6e0024_T_004-bkkpn750}
+  - {type: variant, offset: 4834, length: 1, content: 等, 甲: 為}
   - {type: punctuation, offset: 4838, content: 、, id: KR6e0024_T_004-bkkpn751}
   - {type: punctuation, offset: 4842, content: ，, id: KR6e0024_T_004-bkkpn752}
   - {type: punctuation, offset: 4846, content: ，, id: KR6e0024_T_004-bkkpn753}
@@ -1614,4 +1614,4 @@ markers:
   - {type: line-break, offset: 7290, content: '', id: KR6e0024_T_002a-1026a04, ed: T, 'n': 1026a04}
   - {type: line-break, offset: 7290, content: '', id: KR6e0024_T_002a-1026a05, ed: T, 'n': 1026a05}
   back: []
-hash: sha256:e7b774a879e4def389cfb287428b7ec6d5c92cc36378a11a423046ea334606d3
+hash: sha256:65c52fa8992dd6009f10f5bcea7b12731a2398be4f5e2c0aa2f18e42c6dfa7e3

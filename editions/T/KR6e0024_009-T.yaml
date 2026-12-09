@@ -13,7 +13,7 @@ body:
 
       卷四之下'}
   - {type: 'cbeta:juan-end', offset: 5104, content: 略釋新華嚴經修行次第決疑論卷四之下, id: KR6e0024_T_004b-juan-end, juan_n: 004b, jhead: 略釋新華嚴經修行次第決疑論卷四之下}
-  - {type: 序, offset: 5104, content: 決疑論後記, id: KR6e0024_T_004b-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 5104, content: 決疑論後記, id: KR6e0024_T_004b-mulu-1, level: '1', mulu_type: 序}
 metadata:
   title: 略釋新華嚴經修行次第決疑論
   edition:
@@ -22,4 +22,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T36/T36n1741.xml
     old_id: T36n1741
-hash: sha256:87651accd2d25ee549b0b0db2e167405942671dab70e4beab87993c123dd18c5
+hash: sha256:566be633018d90ad438769d16b4143901ef53f5b762efa3cd36dcbac8a26272c

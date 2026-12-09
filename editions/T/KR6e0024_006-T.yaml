@@ -12,7 +12,7 @@ body:
       卷三之上', id: KR6e0024_T_003a-juan-start, juan_n: 003a, jhead: '略釋新華嚴經修行次第決疑論
 
       卷三之上'}
-  - {type: 其他, offset: 8, content: 十行位, id: KR6e0024_T_003a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 8, content: 十行位, id: KR6e0024_T_003a-mulu-1, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 7152, content: 略釋新華嚴經修行次第決疑論卷三之上, id: KR6e0024_T_003a-juan-end, juan_n: 003a, jhead: 略釋新華嚴經修行次第決疑論卷三之上}
 metadata:
   title: 略釋新華嚴經修行次第決疑論
@@ -22,4 +22,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T36/T36n1741.xml
     old_id: T36n1741
-hash: sha256:f7d63dad803d4245970062ba11041532250edb59a5effaf8d337b679f510e4f8
+hash: sha256:e655becc82c2186fd166df1b1b6293dd8a11c48715c24037a2c7a686941d0f0c

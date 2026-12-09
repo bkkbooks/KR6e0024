@@ -19,180 +19,96 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6e0024_000-T.yaml, hash: 'sha256:2a4b54ac8ce532120cd636fd499119f8465184ee16afb2d8063e0095af8f08e0'}
+  - {seq: 0, filename: KR6e0024_000-T.yaml, hash: 'sha256:b845e00f079f12a8750e70c22d129f29bb0c2d2f1cc3c4c42120aca94a733e61'}
   - {seq: 2, filename: KR6e0024_002-T.yaml, hash: 'sha256:a79c296c040ce0ca0f959d68d681a7bd09647ec6a3687326471213b24348d3a5'}
   - {seq: 3, filename: KR6e0024_003-T.yaml, hash: 'sha256:a67003f2acc0f289676c37e23f96e2888158a149ca8d356ed81033bdb7472b74'}
   - {seq: 4, filename: KR6e0024_004-T.yaml, hash: 'sha256:7918500b09feb4dc3761672498aaba6882d74bb35e80f212bf2693b1c73eb5e7'}
   - {seq: 5, filename: KR6e0024_005-T.yaml, hash: 'sha256:0fbbeffae35f3a6cf5aea47c47f6af1090015506b3b1ed3c68deaa27044ced2f'}
-  - {seq: 6, filename: KR6e0024_006-T.yaml, hash: 'sha256:f7d63dad803d4245970062ba11041532250edb59a5effaf8d337b679f510e4f8'}
-  - {seq: 7, filename: KR6e0024_007-T.yaml, hash: 'sha256:4c506fcdb9e6e19c74fceb45f70afa63716b861b1abebeb212e0c2975f8bd304'}
-  - {seq: 8, filename: KR6e0024_008-T.yaml, hash: 'sha256:a5591e18d8ee623660d120aa13ac81a463e97f99f66ce6e0053b148139d8d8ac'}
-  - {seq: 9, filename: KR6e0024_009-T.yaml, hash: 'sha256:87651accd2d25ee549b0b0db2e167405942671dab70e4beab87993c123dd18c5'}
+  - {seq: 6, filename: KR6e0024_006-T.yaml, hash: 'sha256:e655becc82c2186fd166df1b1b6293dd8a11c48715c24037a2c7a686941d0f0c'}
+  - {seq: 7, filename: KR6e0024_007-T.yaml, hash: 'sha256:7f5a4a1e4c71220219ca24cbd7a76b210803101e0976cc07ccff48c58eef1928'}
+  - {seq: 8, filename: KR6e0024_008-T.yaml, hash: 'sha256:7cbcb56f14ddae4e87f36a748a13162bc25163a8ff61b0ca196b89f577de172a'}
+  - {seq: 9, filename: KR6e0024_009-T.yaml, hash: 'sha256:566be633018d90ad438769d16b4143901ef53f5b762efa3cd36dcbac8a26272c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6e0024_000-T.markers.yaml, hash: 'sha256:a8d600f53a6de2c2245cdfe27c248035447895ed6772e884a9303e9902f5dd77'}
-  - {seq: 2, role: markers, filename: assets/KR6e0024_002-T.markers.yaml, hash: 'sha256:34549a9c310b2e5a6518182ba1671716eb2e2b8e3757bc174861a78f333578e5'}
-  - {seq: 3, role: markers, filename: assets/KR6e0024_003-T.markers.yaml, hash: 'sha256:471eddfe744a3453b8d41ff589320f5749378c12d536504a1d1a00d4c2beffb5'}
-  - {seq: 4, role: markers, filename: assets/KR6e0024_004-T.markers.yaml, hash: 'sha256:e7b774a879e4def389cfb287428b7ec6d5c92cc36378a11a423046ea334606d3'}
-  - {seq: 5, role: markers, filename: assets/KR6e0024_005-T.markers.yaml, hash: 'sha256:2c9a6dd984b947347e5349f2c4b16947a422f6a1b418bc01c2a625a193e5d4cb'}
-  - {seq: 6, role: markers, filename: assets/KR6e0024_006-T.markers.yaml, hash: 'sha256:62c272d112af4244b582b16c89dc737c301b35e07ea8aaaa33fb7386bcec29f9'}
-  - {seq: 7, role: markers, filename: assets/KR6e0024_007-T.markers.yaml, hash: 'sha256:b51beef2819b80a5f54a4f0e3dcb860640021f51b29f3edce287782df55a34a7'}
-  - {seq: 8, role: markers, filename: assets/KR6e0024_008-T.markers.yaml, hash: 'sha256:0a4d8cfd0a3042036d8395865712fbd3ea8cf459fbd9c27f3ca99690a32bceae'}
-  - {seq: 9, role: markers, filename: assets/KR6e0024_009-T.markers.yaml, hash: 'sha256:c7d42e4b6469e4f65fc60360403689053dcc256ac1fe4ee44942f0e57079f622'}
+  - {seq: 0, role: markers, filename: assets/KR6e0024_000-T.markers.yaml, hash: 'sha256:353587c534e9f039109d8aa6d3831f320961b5d183e16d0fc9fcd65f6a5470f5'}
+  - {seq: 2, role: markers, filename: assets/KR6e0024_002-T.markers.yaml, hash: 'sha256:ff58b669e8ab3960f34455d98d6bd58b874d2670894fdf2cc16b04fc276c7b8f'}
+  - {seq: 3, role: markers, filename: assets/KR6e0024_003-T.markers.yaml, hash: 'sha256:e5ed075ad88dd5d8029102b507577080c2b4254ecbb5d64d0faa3f4d91aeb723'}
+  - {seq: 4, role: markers, filename: assets/KR6e0024_004-T.markers.yaml, hash: 'sha256:65c52fa8992dd6009f10f5bcea7b12731a2398be4f5e2c0aa2f18e42c6dfa7e3'}
+  - {seq: 5, role: markers, filename: assets/KR6e0024_005-T.markers.yaml, hash: 'sha256:5ab6da996fbd7040b0da07ba08575ed93dd9a08aa5345eeae62c1a0ef0167e3c'}
+  - {seq: 6, role: markers, filename: assets/KR6e0024_006-T.markers.yaml, hash: 'sha256:00c392f3bdcf5f546de05d822ff1f9170526bcd7e8ba083a0cbd9f8542971753'}
+  - {seq: 7, role: markers, filename: assets/KR6e0024_007-T.markers.yaml, hash: 'sha256:0491ee4d28a64d23cbfe0d0f5fa750f746ee42da087254ae2fd58b7d52e13e24'}
+  - {seq: 8, role: markers, filename: assets/KR6e0024_008-T.markers.yaml, hash: 'sha256:8807be1f62cd8eaaebd1069c819592e1962ed881b0b8a6a5f07ef58190356788'}
+  - {seq: 9, role: markers, filename: assets/KR6e0024_009-T.markers.yaml, hash: 'sha256:83ef564da727e65c5e48932f4c2f7bb2f0dee6b5f33e3ac21faa62123639560b'}
 table_of_contents:
-- ref:
-    seq: 0
-    marker_id: KR6e0024_T_000-mulu-1
-    span:
-    - front
-    - 0
-    - 0
+- ref: {seq: 0, marker_id: KR6e0024_T_000-mulu-1, span: [front, 0, 0]}
   label: 華嚴經決疑論序
   type: mulu
   level: 1
-- ref:
-    seq: 2
-    marker_id: KR6e0024_T_001a-juan-start
-    span:
-    - body
-    - 0
-    - 6031
+- ref: {seq: 2, marker_id: KR6e0024_T_001a-juan-start, span: [body, 0, 6031]}
   label: '略釋新華嚴經修行次第決疑論
 
     卷一之上'
   type: juan
   level: 1
-- ref:
-    seq: 3
-    marker_id: KR6e0024_T_001b-juan-start
-    span:
-    - body
-    - 0
-    - 6953
+- ref: {seq: 3, marker_id: KR6e0024_T_001b-juan-start, span: [body, 0, 6953]}
   label: '略釋新華嚴經修行次第決疑論
 
     卷一之下'
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6e0024_T_002a-juan-start
-    span:
-    - body
-    - 0
-    - 7290
+- ref: {seq: 4, marker_id: KR6e0024_T_002a-juan-start, span: [body, 0, 7290]}
   label: '略釋新華嚴經修行次第決疑論
 
     卷二之上'
   type: juan
   level: 1
-- ref:
-    seq: 4
-    marker_id: KR6e0024_T_002a-mulu-1
-    span:
-    - body
-    - 1312
-    - 1312
+- ref: {seq: 4, marker_id: KR6e0024_T_002a-mulu-1, span: [body, 1312, 1312]}
   label: 十住門
   type: mulu
   level: 1
-- ref:
-    seq: 5
-    marker_id: KR6e0024_T_002b-juan-start
-    span:
-    - body
-    - 0
-    - 6894
+- ref: {seq: 5, marker_id: KR6e0024_T_002b-juan-start, span: [body, 0, 6894]}
   label: '略釋新華嚴經修行次第決疑論
 
     卷二之下'
   type: juan
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6e0024_T_003a-juan-start
-    span:
-    - body
-    - 0
-    - 7152
+- ref: {seq: 6, marker_id: KR6e0024_T_003a-juan-start, span: [body, 0, 7152]}
   label: '略釋新華嚴經修行次第決疑論
 
     卷三之上'
   type: juan
   level: 1
-- ref:
-    seq: 6
-    marker_id: KR6e0024_T_003a-mulu-1
-    span:
-    - body
-    - 8
-    - 8
+- ref: {seq: 6, marker_id: KR6e0024_T_003a-mulu-1, span: [body, 8, 8]}
   label: 十行位
   type: mulu
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6e0024_T_003b-juan-start
-    span:
-    - body
-    - 0
-    - 6707
+- ref: {seq: 7, marker_id: KR6e0024_T_003b-juan-start, span: [body, 0, 6707]}
   label: '略釋新華嚴經修行次第決疑論
 
     卷三之下'
   type: juan
   level: 1
-- ref:
-    seq: 7
-    marker_id: KR6e0024_T_003b-mulu-1
-    span:
-    - body
-    - 8
-    - 8
+- ref: {seq: 7, marker_id: KR6e0024_T_003b-mulu-1, span: [body, 8, 8]}
   label: 十迴向
   type: mulu
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6e0024_T_004a-juan-start
-    span:
-    - body
-    - 0
-    - 6908
+- ref: {seq: 8, marker_id: KR6e0024_T_004a-juan-start, span: [body, 0, 6908]}
   label: '略釋新華嚴經修行次第決疑論
 
     卷四之上'
   type: juan
   level: 1
-- ref:
-    seq: 8
-    marker_id: KR6e0024_T_004a-mulu-1
-    span:
-    - body
-    - 8
-    - 8
+- ref: {seq: 8, marker_id: KR6e0024_T_004a-mulu-1, span: [body, 8, 8]}
   label: 十地位
   type: mulu
   level: 1
-- ref:
-    seq: 9
-    marker_id: KR6e0024_T_004b-juan-start
-    span:
-    - body
-    - 0
-    - 6355
+- ref: {seq: 9, marker_id: KR6e0024_T_004b-juan-start, span: [body, 0, 6355]}
   label: '略釋新華嚴經修行次第決疑論
 
     卷四之下'
   type: juan
   level: 1
-- ref:
-    seq: 9
-    marker_id: KR6e0024_T_004b-mulu-1
-    span:
-    - body
-    - 5104
-    - 5104
+- ref: {seq: 9, marker_id: KR6e0024_T_004b-mulu-1, span: [body, 5104, 5104]}
   label: 決疑論後記
   type: mulu
   level: 1
-hash: sha256:a94d6bb8663d2d055f7db54771330915e2347a597e55ad9d37899ebefc44e176
+hash: sha256:68c548a4460557e4ca8c4d2c4c6cea9f00cfd7c3ba78a8521e69f5b26c6f3920
